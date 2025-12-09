@@ -42,14 +42,6 @@
         }
         .nav-link{ color: rgba(255,255,255,0.95) !important; font-weight:600; }
         
-        
-  /* NAVBAR
-
-    .navbar{ background: linear-gradient(90deg,var(--farm-green), #45d64c); box-shadow: 0 6px 18px rgba(201, 169, 169, 0.12); }
-    .navbar .navbar-brand{ font-weight:700; letter-spacing:0.5px; color:#fff; }
-    .nav-link{ color: rgba(255,255,255,0.95) !important; font-weight:600; } */
-
-        
     /* HERO */
     .hero {
       display: grid;
@@ -106,42 +98,7 @@
       border: 6px solid #fff;
       background: #fff;
     }
-   
-        /* .hero-video {
-            position: relative;
-            height: 100vh;
-            overflow: hidden;
-        }
-        .hero-video video {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-        .hero-overlay {
-            position: absolute;
-            top: 0; left: 0; right: 0; bottom: 0;
-            background: rgba(0, 0, 0, 0.5);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            color: white;
-            z-index: 2;
-        }
-        .hero-overlay h1 { font-size: 4rem; font-weight: 600; margin-bottom: 1rem; text-shadow: 2px 2px 8px rgba(0,0,0,0.8); }
-        .hero-overlay p { font-size: 1.5rem; margin-bottom: 2rem; }
-        .btn-custom {
-            background: linear-gradient(45deg, #FF9800, #FFB74D);
-            border: none;
-            color: white;
-            padding: 15px 40px;
-            border-radius: 35px;
-            font-weight: 500;
-            box-shadow: 0 6px 15px rgba(255, 152, 0, 0.4);
-            transition: all 0.3s ease;
-        }
-        .btn-custom:hover { transform: translateY(-5px); box-shadow: 0 10px 25px rgba(255, 152, 0, 0.5); } */
-
+ 
         .hero-carousel .carousel-item {
             height: 100vh;
             background-size: cover;
@@ -152,8 +109,6 @@
             content: '';
             position: absolute;
             top: 0; left: 0; right: 0; bottom: 0;
-            /* background: rgba(217, 186, 73, 0.5); */
-            /* background: rgba(32, 32, 30, 0.5); */
             background: rgba(217, 186, 73, 0.5);
             z-index: 1;
         }
@@ -186,13 +141,6 @@
             padding: 60px 0;
             text-align: center;
         }
-        /* .stat-item { margin-bottom: 20px; }
-        .stat-number {
-            font-size: 3rem;
-            font-weight: 600;
-            display: block;
-            animation: countUp 2s ease-out;
-        } */
 
         /* Stats Section */
 .stats-section {
@@ -401,23 +349,6 @@
         </div>
     </nav>
 
-
-
-    <!-- Hero Video Section
-    <section class="hero-video">
-        <video autoplay muted loop poster="https://source.unsplash.com/featured/?farm-cows" aria-label="Video of cows on a farm">
-            <source src="https://www.pexels.com/video/cows-on-a-grass-field-854193/" type="video/mp4">  <!-- Replaced with a relevant free stock video; replace with your AI-generated URL if available -->
-            
-        <!-- </video>
-        <div class="hero-overlay">
-            <div>
-                <h1>Fresh from the Farm</h1>
-                <p>Organic dairy delivered in hygienic glass bottles.</p>
-                <a href="#products" class="btn btn-custom btn-lg">Shop Now</a>
-            </div>
-        </div>
-    </section> -->
-
     <!-- Hero Carousel -->
     <section class="hero-carousel">
         <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
@@ -454,7 +385,6 @@
 
     <div class="hero">
       <div class="hero-left">
-        <!-- <h1>Shree<br>Shyam<br>Farms</h1> -->
 
         <h1>Shree Shyam Farms </h1>
         <div class="ribbon">FARM FRESH &amp; NO PLASTIC USE</div>
@@ -479,31 +409,6 @@
     </div>
 
     </section>
-
-    <!-- Stats Section -->
-    <!-- <section class="stats-section">
-        <div class="container">
-            <h2 class="mb-4">Farm Fresh Stats</h2>
-            <div class="row">
-                <div class="col-md-3 stat-item">
-                    <span class="stat-number">500+</span>
-                    <p>Happy Customers</p>
-                </div>
-                <div class="col-md-3 stat-item">
-                    <span class="stat-number">10K+</span>
-                    <p>Bottles Delivered</p>
-                </div>
-                <div class="col-md-3 stat-item">
-                    <span class="stat-number">100%</span>
-                    <p>Organic & Hygienic</p>
-                </div>
-                <div class="col-md-3 stat-item">
-                    <span class="stat-number">24/7</span>
-                    <p>Delivery Service</p>
-                </div>
-            </div>
-        </div>
-    </section> -->
 
     <section class="stats-section">
     <div class="container">
@@ -570,46 +475,7 @@
     <div class="left"><i class="bi bi-truck"></i> Daily Home Delivery Available</div>
     <div class="right muted">Free bottle pickup &amp; cleaning | Contact: <strong>6269112243</strong></div>
   </div>
-
-    <!-- Products Section
-    <section id="products" class="py-5 bg-light">
-        <div class="container">
-            <h2 class="text-center mb-5 fw-bold">Our Dairy Products</h2>
-            <div class="row g-4">
-                <div class="col-md-4">
-                    <div class="product-card">
-                        <img src="https://source.unsplash.com/featured/?milk-bottle" alt="Glass bottle of fresh milk on a farm">
-                        <div class="card-body text-center">
-                            <h5 class="card-title">Fresh Milk (300 ml)</h5>
-                            <p class="card-text">Rs. 25 <br> Pasteurized and chilled in glass.</p>
-                            <button class="btn btn-custom add-to-cart" data-product="Fresh Milk (1L)">Add to Cart</button>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="product-card">
-                        <img src="https://source.unsplash.com/featured/?yogurt" alt="Glass bottle of fresh milk on a farm">
-                        <div class="card-body text-center">
-                            <h5 class="card-title">Fresh Milk (500 ml)</h5>
-                            <p class="card-text">Rs. 35 <br> Probiotic-rich and hygienic.</p>
-                            <button class="btn btn-custom add-to-cart" data-product="Organic Yogurt (500g)">Add to Cart</button>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="product-card">
-                        <img src="https://source.unsplash.com/featured/?cheese" alt="Glass bottle of fresh milk on a farm">
-                        <div class="card-body text-center">
-                            <h5 class="card-title">Fresh Milk (1L)</h5>
-                            <p class="card-text">Rs. 69 <br>  Fresh from the farm.</p>
-                            <button class="btn btn-custom add-to-cart" data-product="Artisan Cheese (200g)">Add to Cart</button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section> -->
-
+    
       <!-- PRODUCTS -->
   <section id="products" class="products">
     <div class="container">
@@ -617,7 +483,6 @@
       <div class="row g-4">
         <div class="col-md-4">
           <div class="product-card card h-100">
-            <!-- <img src="https://source.unsplash.com/featured/?milk-bottle,glass" class="card-img-top" alt="Glass bottle fresh milk"> -->
             <div class="card-body text-center">
               <div class="product-title">Fresh Milk — 300 ml</div>
               <div class="price">Rs. 25</div>
@@ -629,7 +494,6 @@
 
         <div class="col-md-4">
           <div class="product-card card h-100">
-            <!-- <img src="https://source.unsplash.com/featured/?milk-bottle,500ml" class="card-img-top" alt="500 ml milk bottle"> -->
             <div class="card-body text-center">
               <div class="product-title">Fresh Milk — 500 ml</div>
               <div class="price">Rs. 35</div>
@@ -640,8 +504,7 @@
         </div>
 
         <div class="col-md-4">
-          <div class="product-card card h-100">
-            <!-- <img src="https://source.unsplash.com/featured/?milk-bottle,1l" class="card-img-top" alt="1 liter milk bottle"> -->
+          <div class="product-card card h-100">      
             <div class="card-body text-center">
               <div class="product-title">Fresh Milk — 1 L</div>
               <div class="price">Rs. 69</div>
@@ -717,23 +580,6 @@
     <section id="contact" class="py-5 bg-light">
         <div class="container">
             <h2 class="text-center mb-5 fw-bold">Contact Us</h2>
-            <!-- <form action="https://formspree.io/f/your-form-id" method="POST" class="mx-auto" style="max-width: 600px;">
-                <div class="mb-3">
-                    <label for="name" class="form-label">Name</label>
-                    <input type="text" class="form-control" id="name" name="name" required>
-                </div>
-                <div class="mb-3">
-                    <label for="email" class="form-label">Email</label>
-                    <input type="email" class="form-control" id="email" name="email" required>
-                </div>
-                <div class="mb-3">
-                    <label for="message" class="form-label">Message</label>
-                    <textarea class="form-control" id="message" name="message" rows="4" required></textarea>
-                </div>
-                <button type="submit" class="btn btn-custom">Send Message</button>
-            </form> -->
-
-
             <form id="whatsappForm" style="
                 max-width: 500px;
                 width: 100%;
@@ -819,7 +665,7 @@ document.getElementById("whatsappForm").addEventListener("submit", function(e) {
     let product = document.getElementById("product").value;
     let qty = document.getElementById("qty").value;
 
-    let whatsappNumber = "918463896155"; // YOUR NUMBER
+    let whatsappNumber = "919479437110"; // YOUR NUMBER
 
     let url =
       "https://wa.me/" + whatsappNumber + 
@@ -833,26 +679,7 @@ document.getElementById("whatsappForm").addEventListener("submit", function(e) {
     window.open(url, "_blank").focus();
 });
 </script>
-<!-- <script>
-function sendToWhatsApp() {
-    let name = document.getElementById("name").value;
-    let phone = document.getElementById("phone").value;
-    let message = document.getElementById("message").value;
-
-    let whatsappNumber = "8463896155"; // ← Your WhatsApp Number
-
-    let url =
-      "https://wa.me/" +
-      whatsappNumber +
-      "?text=" +
-      "Name: " + name + "%0a" +
-      "Phone: " + phone + "%0a" +
-      "Message: " + message;
-
-    window.open(url, "_blank");
-}
-</script> -->
-
 
 </body>
+
 </html>
